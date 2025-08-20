@@ -71,6 +71,12 @@ The model is a **Sequential CNN**, consisting of:
 - 🩻 Experiment 3 achieved fracture localization for better diagnostic support.  
 
 ---
+## 🤝 Collaborators
+This project was developed in collaboration with classmates as part of a coursework assignment.
+
+🔗 Google Colab Link
+You can run and explore the notebook using the following link:
+👉 [Open in Google Colab](https://colab.research.google.com/drive/1uJjXF1dLpNti4Nit3BEN-C_nzTR3uUm9?usp=drive_link)
 
 ## 📂 Technologies Used
 
@@ -92,5 +98,5 @@ The model is a **Sequential CNN**, consisting of:
 ## 📚 Academic Project
 
 Academic project developed during the Bachelor's Degree in Biomedical Engineering.
-Subject: Accesibility and Usability
-Author: Esther Bermejo Martinez and classmates.
+Subject: medical image analysis and processing
+Author: Esther Bermejo Martinez.
